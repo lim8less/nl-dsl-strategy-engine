@@ -1,0 +1,1 @@
+Buy when close is above 20-day SMA and volume above 1M. Exit when RSI(14) falls below 30.

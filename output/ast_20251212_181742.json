@@ -1,0 +1,47 @@
+{
+  "entry": {
+    "type": "and",
+    "children": [
+      {
+        "type": "comparison",
+        "op": ">",
+        "left": {
+          "type": "series",
+          "name": "close"
+        },
+        "right": {
+          "type": "number",
+          "value": 20
+        }
+      },
+      {
+        "type": "comparison",
+        "op": ">",
+        "left": {
+          "type": "series",
+          "name": "volume"
+        },
+        "right": {
+          "type": "number",
+          "value": 1000000
+        }
+      }
+    ]
+  },
+  "exit": {
+    "type": "comparison",
+    "op": "<",
+    "left": {
+      "type": "indicator",
+      "name": "rsi",
+      "args": [
+        "close",
+        14
+      ]
+    },
+    "right": {
+      "type": "number",
+      "value": 30
+    }
+  }
+}
